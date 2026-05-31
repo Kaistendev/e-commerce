@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-primary: 79 70 229;
+    --color-primary-dark: 67 56 202;
+  }
+  body {
+    @apply bg-gray-50 text-gray-900 antialiased;
+  }
+}
